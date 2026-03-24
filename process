@@ -1,0 +1,25 @@
+<html>   
+    <head> 
+        <title> Pagina principal</title>
+ </head>   
+ <body> 
+    <h1><strong><i>O QUE ESPERAR DO FUTURO DA TECNOLOGIA: BLOG</i></strong></h1>
+  <ul>  
+    <li><a href="#surgimento">Futuro da tecnologia</a></li>
+    <li><a href="#mercado-de-trabalho">Mercado de Trabalho</a></li>
+    <li><a href="#sustentabilidade">Sustentabilidade e Tecnologia</a></li>
+</ul>
+    <h2 id="surgimento">O Futuro da Tecnologia: Como a Inovação Está Transformando o Mundo</h2>
+    <p>A tecnologia vem evoluindo em um ritmo acelerado nas últimas décadas, impactando diretamente a forma como vivemos, trabalhamos e nos relacionamos. De avanços em inteligência artificial até a popularização da internet das coisas, estamos vivendo uma verdadeira revolução digital que redefine constantemente os limites do possível.</p1>
+    <blockquote>Muito importante entender o que a tecnologia tem a crescer e como isso pode afetar de diversas maneiras na sua vida.</blockquote>
+    <h2 id="mercado-de-trabalho">Impactos no Mercado de Trabalho</h2>
+    <p>Com a automação crescente, surgem debates sobre o futuro do trabalho. Algumas profissões tendem a desaparecer, enquanto novas oportunidades são criadas em áreas como tecnologia, análise de dados e cibersegurança.
+
+A adaptação a esse novo cenário exige qualificação constante e desenvolvimento de habilidades como pensamento crítico, criatividade e inteligência emocional.</p1>
+
+    <h2 id= "sustentabilidade">Sustentabilidade e Tecnologia</h2>
+    <p>Outro ponto importante é o uso da tecnologia para promover a sustentabilidade. Energias renováveis, veículos elétricos e soluções inteligentes para consumo consciente estão ajudando a reduzir impactos ambientais.
+
+Empresas e governos vêm investindo cada vez mais em inovação sustentável, mostrando que crescimento econômico e preservação ambiental podem caminhar juntos.</p1>
+</body>
+</html>
